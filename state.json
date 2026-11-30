@@ -1487,18 +1487,22 @@
   "eaUNEWcxPsy6kbhZCwGQUD",
   "gLczgjwaKZTEXRgLQC4tJ3",
   "4ri8GLzoPxq5y9t3LJKCyD",
-  "lobsters:jjotej"
+  "lobsters:jjotej",
+  "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.theverge.com/?p=1046451",
+  "https://www.engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang/",
+  "TheNextWeb=3d6dc9ef63298cc38690757d313ee3d3"
  ],
  "posted": {
   "viral": 250,
-  "editorial": 246
+  "editorial": 247
  },
  "recent_labels": [
-  "The Next Web",
   "Habr",
   "Hacker News",
   "Hacker News",
-  "Lobsters"
+  "Lobsters",
+  "Slashdot"
  ],
  "last_digest": "2026-11-27",
  "history": [
@@ -1634,32 +1638,16 @@
    "source": "xetera.dev",
    "score": 0.12317,
    "at": "2026-11-29T21:54:14.837537+00:00"
+  },
+  {
+   "title": "احضار مدیرعامل Nvidia به کنگره آمریکا برای پاسخگویی درباره امنیت ملی",
+   "url": "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "score": 0.68015,
+   "at": "2026-11-30T17:16:24.159154+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "amazon",
-    "books",
-    "buying",
-    "company",
-    "destroys",
-    "device",
-    "facility",
-    "found",
-    "placed",
-    "rare",
-    "scans",
-    "see",
-    "shipment",
-    "tracking",
-    "we-tracked-a",
-    "where",
-    "which",
-    "www.404media.co"
-   ],
-   "at": "2026-08-30T18:42:13.137044+00:00"
-  },
   {
    "sig": [
     "america",
@@ -7170,109 +7158,33 @@
     "post-quantum"
    ],
    "at": "2026-11-29T21:54:14.837537+00:00"
+  },
+  {
+   "sig": [
+    "adds",
+    "ceo",
+    "chief",
+    "compliance",
+    "congress",
+    "congressmen",
+    "controls",
+    "criticism",
+    "directly",
+    "export",
+    "faces",
+    "gpu",
+    "huang",
+    "jensen",
+    "nvidia",
+    "officer",
+    "report",
+    "tough",
+    "tracking"
+   ],
+   "at": "2026-11-30T17:16:24.159154+00:00"
   }
  ],
  "snapshots": {
-  "hn:50486178": [
-   159,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50485295": [
-   307,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50484960": [
-   490,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50484658": [
-   413,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50484650": [
-   304,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50484496": [
-   291,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50484421": [
-   577,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50484235": [
-   348,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50484007": [
-   205,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50484006": [
-   240,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50483875": [
-   364,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50483759": [
-   238,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50483611": [
-   596,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50483533": [
-   137,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50483480": [
-   992,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50483391": [
-   95,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n27eybepaf2c": [
-   114,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n27aiwihl226": [
-   152,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n27prtkz3s2r": [
-   10,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50492315": [
-   90,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50491423": [
-   130,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50490778": [
-   92,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50490593": [
-   278,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50489678": [
-   184,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50489652": [
-   230,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
   "hn:50489641": [
    2871,
    "2026-11-14T01:33:13.355316+00:00"
@@ -9572,6 +9484,106 @@
   "lobsters:abzfxx": [
    28,
    "2026-11-29T21:53:37.673776+00:00"
+  ],
+  "hn:50701252": [
+   205,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50701168": [
+   202,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50701050": [
+   108,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50700582": [
+   817,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50699609": [
+   293,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50699391": [
+   154,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50699328": [
+   139,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50699217": [
+   543,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50699057": [
+   162,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50698903": [
+   794,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50698834": [
+   393,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50698797": [
+   1238,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50697631": [
+   1077,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "lobsters:bbo39t": [
+   100,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "lobsters:ckfcg1": [
+   84,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "lobsters:pupf4s": [
+   38,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3k3ngogds26": [
+   102,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3jxgqce6c2m": [
+   416,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3jwhggsvk2k": [
+   245,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3jafg2wfj2u": [
+   684,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3iya4qqzc25": [
+   165,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jwdofe5cg5": [
+   66,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jw5qhhxcg5": [
+   200,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jvukdo7sg5": [
+   457,
+   "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jvawbqgkg5": [
+   101,
+   "2026-11-30T17:15:45.207566+00:00"
   ]
  }
 }
