@@ -1491,17 +1491,21 @@
   "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.theverge.com/?p=1046451",
   "https://www.engadget.com/2330953/nvidias-new-chief-compliance-officer-will-report-directly-to-jensen-huang/",
-  "TheNextWeb=3d6dc9ef63298cc38690757d313ee3d3"
+  "TheNextWeb=3d6dc9ef63298cc38690757d313ee3d3",
+  "https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://techcrunch.com/?p=3193075",
+  "https://www.securityweek.com/?p=51122",
+  "TheNextWeb=763fed0defbe882aea794b20e4569b6c"
  ],
  "posted": {
   "viral": 250,
-  "editorial": 247
+  "editorial": 248
  },
  "recent_labels": [
-  "Habr",
   "Hacker News",
   "Hacker News",
   "Lobsters",
+  "Slashdot",
   "Slashdot"
  ],
  "last_digest": "2026-11-27",
@@ -1645,29 +1649,16 @@
    "source": "Slashdot",
    "score": 0.68015,
    "at": "2026-11-30T17:16:24.159154+00:00"
+  },
+  {
+   "title": "تأخیر در توسعه مدل هوش مصنوعی Anthropic برای ارتقای استانداردهای امنیتی",
+   "url": "https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "score": 0.32358,
+   "at": "2026-12-01T07:50:28.194399+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "america",
-    "bows",
-    "changed",
-    "google",
-    "instead",
-    "lake",
-    "maps",
-    "ontario",
-    "relabels",
-    "renamed",
-    "renames",
-    "shows",
-    "trump",
-    "u.s",
-    "users"
-   ],
-   "at": "2026-08-30T21:57:47.231646+00:00"
-  },
   {
    "sig": [
     "auto",
@@ -7182,81 +7173,31 @@
     "tracking"
    ],
    "at": "2026-11-30T17:16:24.159154+00:00"
+  },
+  {
+   "sig": [
+    "amodei",
+    "anthropic",
+    "asks",
+    "calls",
+    "concerns",
+    "congress",
+    "delays",
+    "frontier",
+    "latest",
+    "laws",
+    "limit",
+    "model",
+    "next",
+    "safety",
+    "slow",
+    "speed",
+    "training"
+   ],
+   "at": "2026-12-01T07:50:28.194399+00:00"
   }
  ],
  "snapshots": {
-  "hn:50489641": [
-   2871,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50489083": [
-   574,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50488835": [
-   101,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50488664": [
-   76,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50488470": [
-   165,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50488464": [
-   136,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50487864": [
-   611,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50487688": [
-   217,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50487605": [
-   128,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50487469": [
-   144,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50483959": [
-   89,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "lobsters:xca2qj": [
-   47,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "lobsters:kb3fs1": [
-   28,
-   "2026-11-14T01:33:13.355316+00:00"
-  ],
-  "hn:50493904": [
-   320,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
-  "hn:50493251": [
-   1470,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
-  "hn:50492993": [
-   299,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
-  "hn:50492950": [
-   141,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
-  "hn:50492860": [
-   213,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
   "hn:50492601": [
    212,
    "2026-11-14T12:23:14.905521+00:00"
@@ -9584,6 +9525,78 @@
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jvawbqgkg5": [
    101,
    "2026-11-30T17:15:45.207566+00:00"
+  ],
+  "hn:50710269": [
+   159,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50709211": [
+   287,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50708988": [
+   109,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50708911": [
+   156,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50708657": [
+   279,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50707904": [
+   486,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50707866": [
+   847,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50707834": [
+   1160,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50707829": [
+   264,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50707490": [
+   244,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50706635": [
+   571,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50706614": [
+   433,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50705876": [
+   542,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "lobsters:jm6vtf": [
+   76,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3lhhezhecpy": [
+   126,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3lcr5mzqcpy": [
+   934,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3lcke55w2py": [
+   163,
+   "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3kvgbcnuc2s": [
+   32,
+   "2026-12-01T07:50:25.696732+00:00"
   ]
  }
 }
