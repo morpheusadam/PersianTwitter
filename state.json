@@ -1495,18 +1495,22 @@
   "https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://techcrunch.com/?p=3193075",
   "https://www.securityweek.com/?p=51122",
-  "TheNextWeb=763fed0defbe882aea794b20e4569b6c"
+  "TheNextWeb=763fed0defbe882aea794b20e4569b6c",
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+  "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+  "https://habr.com/ru/articles/1114812/",
+  "https://www.neowin.net/news/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-accounts/"
  ],
  "posted": {
   "viral": 250,
-  "editorial": 248
+  "editorial": 249
  },
  "recent_labels": [
   "Hacker News",
-  "Hacker News",
   "Lobsters",
   "Slashdot",
-  "Slashdot"
+  "Slashdot",
+  "The Hacker News"
  ],
  "last_digest": "2026-11-27",
  "history": [
@@ -1656,20 +1660,16 @@
    "source": "Slashdot",
    "score": 0.32358,
    "at": "2026-12-01T07:50:28.194399+00:00"
+  },
+  {
+   "title": "هشدار واتس‌اپ به کاربران آیفون برای به‌روزرسانی سیستم‌عامل جهت مقابله با بدافزارها",
+   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+   "source": "The Hacker News",
+   "score": 0.42735,
+   "at": "2026-12-02T06:00:18.618217+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "auto",
-    "breaking",
-    "claude",
-    "code",
-    "mode",
-    "opus"
-   ],
-   "at": "2026-08-31T11:44:20.483182+00:00"
-  },
   {
    "sig": [
     "app",
@@ -7195,77 +7195,31 @@
     "training"
    ],
    "at": "2026-12-01T07:50:28.194399+00:00"
+  },
+  {
+   "sig": [
+    "accounts",
+    "attacks",
+    "authenticator",
+    "bug",
+    "fixes",
+    "force",
+    "google",
+    "ios",
+    "iphone",
+    "locked",
+    "locks",
+    "malware",
+    "spread",
+    "update",
+    "users",
+    "website-based",
+    "whatsapp"
+   ],
+   "at": "2026-12-02T06:00:18.618217+00:00"
   }
  ],
  "snapshots": {
-  "hn:50492601": [
-   212,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
-  "hn:50492456": [
-   599,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
-  "hn:50492141": [
-   260,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n2aq6ys3s22r": [
-   13,
-   "2026-11-14T12:23:14.905521+00:00"
-  ],
-  "hn:50494696": [
-   162,
-   "2026-11-14T18:22:56.276695+00:00"
-  ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n2b5onqbvc2v": [
-   19,
-   "2026-11-14T18:22:56.276695+00:00"
-  ],
-  "hn:50498063": [
-   244,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497900": [
-   294,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497892": [
-   342,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497155": [
-   253,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497147": [
-   121,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497132": [
-   170,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497009": [
-   688,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50496811": [
-   206,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50496602": [
-   711,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2bleyuhad2h": [
-   163,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50500963": [
-   699,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
   "hn:50499723": [
    259,
    "2026-11-14T22:38:59.384360+00:00"
@@ -9597,6 +9551,74 @@
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3kvgbcnuc2s": [
    32,
    "2026-12-01T07:50:25.696732+00:00"
+  ],
+  "hn:50724381": [
+   119,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50724245": [
+   112,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50724017": [
+   175,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50723511": [
+   429,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50723105": [
+   99,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50722372": [
+   262,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50722317": [
+   2654,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50721160": [
+   138,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50721097": [
+   170,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50720975": [
+   687,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50720734": [
+   352,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50720630": [
+   159,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50719485": [
+   534,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50718594": [
+   325,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3muvpn2xr26": [
+   153,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3nifqs3g22q": [
+   30,
+   "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3n2qpk3vs2a": [
+   237,
+   "2026-12-02T05:59:38.901643+00:00"
   ]
  }
 }
