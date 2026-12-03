@@ -1499,18 +1499,19 @@
   "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
   "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
   "https://habr.com/ru/articles/1114812/",
-  "https://www.neowin.net/news/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-accounts/"
+  "https://www.neowin.net/news/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-accounts/",
+  "hn:50740535"
  ],
  "posted": {
-  "viral": 250,
+  "viral": 251,
   "editorial": 249
  },
  "recent_labels": [
-  "Hacker News",
   "Lobsters",
   "Slashdot",
   "Slashdot",
-  "The Hacker News"
+  "The Hacker News",
+  "Hacker News"
  ],
  "last_digest": "2026-11-27",
  "history": [
@@ -1667,24 +1668,16 @@
    "source": "The Hacker News",
    "score": 0.42735,
    "at": "2026-12-02T06:00:18.618217+00:00"
+  },
+  {
+   "title": "معرفی ext: چارچوب امن برای بهبود خودکار عملکرد ایجنت‌های هوش مصنوعی",
+   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "source": "ut-infraai.github.io",
+   "score": 0.09267,
+   "at": "2026-12-03T08:00:37.637202+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "app",
-    "hosting",
-    "lake",
-    "mapquest",
-    "move",
-    "navigation",
-    "ontario",
-    "refusing",
-    "rename",
-    "surges"
-   ],
-   "at": "2026-08-31T19:12:06.613024+00:00"
-  },
   {
    "sig": [
     "job",
@@ -7217,49 +7210,18 @@
     "whatsapp"
    ],
    "at": "2026-12-02T06:00:18.618217+00:00"
+  },
+  {
+   "sig": [
+    "agent",
+    "ebpf",
+    "harnesses",
+    "need"
+   ],
+   "at": "2026-12-03T08:00:37.637202+00:00"
   }
  ],
  "snapshots": {
-  "hn:50499723": [
-   259,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50499083": [
-   271,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50499038": [
-   276,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50499017": [
-   904,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497589": [
-   138,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497416": [
-   59,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50497137": [
-   103,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50496885": [
-   109,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50496051": [
-   150,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "lobsters:fllb0m": [
-   47,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2cc2gh72s2c": [
    114,
    "2026-11-14T22:38:59.384360+00:00"
@@ -9619,6 +9581,46 @@
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3n2qpk3vs2a": [
    237,
    "2026-12-02T05:59:38.901643+00:00"
+  ],
+  "hn:50740755": [
+   145,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50740554": [
+   632,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50740535": [
+   156,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50740295": [
+   65,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50736864": [
+   696,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50736464": [
+   1025,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50736332": [
+   103,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50735795": [
+   202,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50735572": [
+   1582,
+   "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "lobsters:mvjmqo": [
+   48,
+   "2026-12-03T08:00:21.254336+00:00"
   ]
  }
 }
