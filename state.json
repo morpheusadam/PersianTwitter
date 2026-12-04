@@ -1500,18 +1500,22 @@
   "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
   "https://habr.com/ru/articles/1114812/",
   "https://www.neowin.net/news/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-accounts/",
-  "hn:50740535"
+  "hn:50740535",
+  "https://therecord.media/rotterdam-port-cyberattack-data",
+  "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+  "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+  "https://www.neowin.net/news/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
  ],
  "posted": {
   "viral": 251,
-  "editorial": 249
+  "editorial": 250
  },
  "recent_labels": [
-  "Lobsters",
   "Slashdot",
   "Slashdot",
   "The Hacker News",
-  "Hacker News"
+  "Hacker News",
+  "The Record"
  ],
  "last_digest": "2026-11-27",
  "history": [
@@ -1675,18 +1679,16 @@
    "source": "ut-infraai.github.io",
    "score": 0.09267,
    "at": "2026-12-03T08:00:37.637202+00:00"
+  },
+  {
+   "title": "نشت اطلاعات کارکنان بندر روتردام در پی حمله سایبری",
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+   "source": "The Record",
+   "score": 0.35867,
+   "at": "2026-12-04T06:52:54.482808+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "job",
-    "may",
-    "safest",
-    "writing"
-   ],
-   "at": "2026-08-31T23:16:53.083530+00:00"
-  },
   {
    "sig": [
     "anubis",
@@ -7219,97 +7221,27 @@
     "need"
    ],
    "at": "2026-12-03T08:00:37.637202+00:00"
+  },
+  {
+   "sig": [
+    "ai-powered",
+    "authority",
+    "breach",
+    "caused",
+    "cyberattack",
+    "data",
+    "discloses",
+    "doordash",
+    "employee",
+    "investigating",
+    "port",
+    "rotterdam",
+    "theft"
+   ],
+   "at": "2026-12-04T06:52:54.482808+00:00"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2cc2gh72s2c": [
-   114,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n2c4xa25ws2h": [
-   28,
-   "2026-11-14T22:38:59.384360+00:00"
-  ],
-  "hn:50504277": [
-   69,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "hn:50504077": [
-   124,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "hn:50504072": [
-   140,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "hn:50503588": [
-   143,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "hn:50503255": [
-   403,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "hn:50502988": [
-   427,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "lobsters:w9j7xs": [
-   35,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2dbu5c4ph2i": [
-   589,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ctm55haw2r": [
-   178,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n2czuaxhtc2c": [
-   15,
-   "2026-11-15T12:53:32.786209+00:00"
-  ],
-  "hn:50505271": [
-   432,
-   "2026-11-15T19:25:52.077385+00:00"
-  ],
-  "hn:50505905": [
-   157,
-   "2026-11-15T19:25:52.077385+00:00"
-  ],
-  "lobsters:h8tghc": [
-   41,
-   "2026-11-15T19:25:52.077385+00:00"
-  ],
-  "lobsters:ofic7z": [
-   32,
-   "2026-11-15T19:25:52.077385+00:00"
-  ],
-  "hn:50507791": [
-   221,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50507303": [
-   2168,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50507206": [
-   165,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50506894": [
-   360,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50506719": [
-   808,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50506588": [
-   177,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
   "hn:50506376": [
    237,
    "2026-11-15T23:26:49.348611+00:00"
@@ -9621,6 +9553,94 @@
   "lobsters:mvjmqo": [
    48,
    "2026-12-03T08:00:21.254336+00:00"
+  ],
+  "hn:50756729": [
+   98,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50756380": [
+   65,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50756365": [
+   264,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50755448": [
+   697,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50754860": [
+   851,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50754174": [
+   61,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50753804": [
+   1229,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50752914": [
+   140,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50752861": [
+   676,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50752625": [
+   110,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50752383": [
+   698,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50751970": [
+   404,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50751763": [
+   256,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50751730": [
+   203,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50750642": [
+   92,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "lobsters:9evvol": [
+   34,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "lobsters:o2hrj6": [
+   43,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3s3pxw6wr2a": [
+   142,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3ryelz47g2u": [
+   154,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3sl2htb522o": [
+   31,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3s3b6ghcs22": [
+   90,
+   "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3seh4ypgs2c": [
+   5,
+   "2026-12-04T06:52:51.997498+00:00"
   ]
  }
 }
