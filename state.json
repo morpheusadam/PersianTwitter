@@ -1504,126 +1504,24 @@
   "https://therecord.media/rotterdam-port-cyberattack-data",
   "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
   "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-  "https://www.neowin.net/news/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  "https://www.neowin.net/news/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+  "https://habr.com/ru/articles/1115990/",
+  "https://3dnews.ru/1152183/#6b126a3ed6b9342d3e0c0653",
+  "572b254f9b8a857e7719c49f560ba9c9"
  ],
  "posted": {
   "viral": 251,
-  "editorial": 250
+  "editorial": 251
  },
  "recent_labels": [
   "Slashdot",
-  "Slashdot",
   "The Hacker News",
   "Hacker News",
-  "The Record"
+  "The Record",
+  "Habr"
  ],
- "last_digest": "2026-11-27",
+ "last_digest": "2026-12-04",
  "history": [
-  {
-   "title": "حمله باج‌افزاری به Nvidia و تهدید به افشای اطلاعات",
-   "url": "https://www.theregister.com/security/2026/11/19/nvidia-adds-possible-hack-to-list-of-very-bad-things-under-investigation/5311153",
-   "source": "The Register",
-   "score": 0.41313,
-   "at": "2026-11-20T21:54:41.002628+00:00"
-  },
-  {
-   "title": "تحقیقات FBI درباره نفوذ احتمالی به پایگاه داده جرایم ملی",
-   "url": "https://www.bbc.com/news/articles/cvze7de86pk3o",
-   "source": "bbc.com",
-   "score": 0.07448,
-   "at": "2026-11-21T13:38:48.970732+00:00"
-  },
-  {
-   "title": "تفاوت عملکرد و هزینه در سطوح پردازشی مدل Gemini 4",
-   "url": "https://bsky.app/profile/simonwillison.net/post/3n2tsb6pguk27",
-   "source": "Simon Willison",
-   "score": 0.40653,
-   "at": "2026-11-21T20:37:20.303329+00:00"
-  },
-  {
-   "title": "انتقاد از تمرکز شرکت‌های هوش مصنوعی بر مسائل ریاضی",
-   "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n2ucwmctac2c",
-   "source": "Emily M. Bender",
-   "score": 0.54124,
-   "at": "2026-11-22T01:28:40.054012+00:00"
-  },
-  {
-   "title": "وابستگی شدید دیتاسنترهای Anthropic به سوخت‌های فسیلی و پیامدهای زیست‌محیطی آن",
-   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-   "source": "betterdatacenterproject.com",
-   "score": 0.08203,
-   "at": "2026-11-22T13:30:20.703702+00:00"
-  },
-  {
-   "title": "جزئیات جدید از اختلال گسترده در سرویس‌های مایکروسافت و نقص‌های امنیتی آن",
-   "url": "https://tech.slashdot.org/story/26/11/22/1949204/microsoft-admits-some-emails-bounced-during-global-outlook-outage-reveals-new-failures?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "score": 0.3031,
-   "at": "2026-11-22T20:28:00.301609+00:00"
-  },
-  {
-   "title": "شکایت یک کاربر از Meta با کمک دستیار هوش مصنوعی خود",
-   "url": "https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/",
-   "source": "404media.co",
-   "score": 0.41929,
-   "at": "2026-11-23T01:02:49.269176+00:00"
-  },
-  {
-   "title": "سرقت اطلاعات کارت‌های بانکی مشتریان از پلتفرم Cleverbridge",
-   "url": "https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573",
-   "source": "The Register",
-   "score": 0.48245,
-   "at": "2026-11-23T16:19:01.649413+00:00"
-  },
-  {
-   "title": "معرفی پلاگین جدید برای مصورسازی خودکار داده‌ها در Datasette",
-   "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-   "source": "simonwillison.net",
-   "score": 0.17139,
-   "at": "2026-11-24T02:59:09.539196+00:00"
-  },
-  {
-   "title": "مرورگر متن‌باز Ladybird پس از چهار سال توسعه به نسخه آلفا رسید",
-   "url": "https://linux.slashdot.org/story/26/11/24/074206/ladybird-web-browserengine-reaches-alpha?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "score": 0.70318,
-   "at": "2026-11-24T16:06:34.114239+00:00"
-  },
-  {
-   "title": "نفوذ سایبری به یکی از سامانه‌های غیرمحرمانه سازمان سیا",
-   "url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
-   "source": "SecurityWeek",
-   "score": 0.35698,
-   "at": "2026-11-25T00:57:56.080429+00:00"
-  },
-  {
-   "title": "محکومیت شرکت Huawei در دادگاه ایالات متحده به اتهام کلاهبرداری و سرقت اسرار تجاری",
-   "url": "https://www.tomshardware.com/tech-industry/huawei-convicted-of-money-laundering-conspiracy-to-steal-trade-secrets-and-fraud-by-us-jury-fbi-says-chinese-tech-giant-built-its-success-on-deception-and-theft",
-   "source": "Tom's Hardware",
-   "score": 0.74949,
-   "at": "2026-11-25T15:54:04.073653+00:00"
-  },
-  {
-   "title": "احتمال هویت مدل هوش مصنوعی Jev به عنوان Qwen3.5-35B-A3B",
-   "url": "https://modaic.dev/blog/latency-doesnt-lie",
-   "source": "modaic.dev",
-   "score": 0.54607,
-   "at": "2026-11-26T00:34:31.246249+00:00"
-  },
-  {
-   "title": "نقش هوش مصنوعی در تسهیل مدیریت و خودکارسازی سرورهای شخصی",
-   "url": "https://janlukas.blog/posts/ai-self-hosting",
-   "source": "janlukas.blog",
-   "score": 0.19471,
-   "at": "2026-11-27T00:43:14.799548+00:00"
-  },
-  {
-   "title": "نفوذ هکرها به پلتفرم ابری Cloud One نیروی هوایی آمریکا",
-   "url": "https://thenextweb.com/news/us-air-force-cloud-one-breach",
-   "source": "The Next Web",
-   "score": 1.35905,
-   "at": "2026-11-27T15:26:37.144074+00:00"
-  },
   {
    "title": "تجربه‌ی کاربری از ابزار برنامه‌نویسی Antigravity و مدل Gemini 4 Neon",
    "url": "https://habr.com/ru/articles/1113558/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113558",
@@ -1686,21 +1584,16 @@
    "source": "The Record",
    "score": 0.35867,
    "at": "2026-12-04T06:52:54.482808+00:00"
+  },
+  {
+   "title": "آغاز پیش‌فروش کنسول‌های بازسازی‌شده PS5 Slim توسط سونی",
+   "url": "https://habr.com/ru/articles/1115990/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115990",
+   "source": "Habr",
+   "score": 0.36632,
+   "at": "2026-12-04T16:14:26.477307+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "anubis",
-    "claude",
-    "engineer",
-    "lol",
-    "refuse",
-    "reverse",
-    "starting"
-   ],
-   "at": "2026-09-01T10:19:14.540127+00:00"
-  },
   {
    "sig": [
     "accessory",
@@ -7239,69 +7132,19 @@
     "theft"
    ],
    "at": "2026-12-04T06:52:54.482808+00:00"
+  },
+  {
+   "sig": [
+    "26.08-14.40.00",
+    "gta",
+    "ps5",
+    "slim",
+    "sony"
+   ],
+   "at": "2026-12-04T16:14:26.477307+00:00"
   }
  ],
  "snapshots": {
-  "hn:50506376": [
-   237,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50506180": [
-   828,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "lobsters:vdxevp": [
-   63,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "lobsters:ek4fkg": [
-   46,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2e3tkmdze2c": [
-   303,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50511395": [
-   129,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50510799": [
-   133,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50510442": [
-   146,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50510042": [
-   109,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50510005": [
-   313,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50509953": [
-   177,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50509883": [
-   237,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50509837": [
-   140,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50509416": [
-   92,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
-  "hn:50509411": [
-   613,
-   "2026-11-15T23:26:49.348611+00:00"
-  ],
   "hn:50509308": [
    228,
    "2026-11-15T23:26:49.348611+00:00"
@@ -9554,14 +9397,6 @@
    48,
    "2026-12-03T08:00:21.254336+00:00"
   ],
-  "hn:50756729": [
-   98,
-   "2026-12-04T06:52:51.997498+00:00"
-  ],
-  "hn:50756380": [
-   65,
-   "2026-12-04T06:52:51.997498+00:00"
-  ],
   "hn:50756365": [
    264,
    "2026-12-04T06:52:51.997498+00:00"
@@ -9641,6 +9476,74 @@
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3seh4ypgs2c": [
    5,
    "2026-12-04T06:52:51.997498+00:00"
+  ],
+  "hn:50756729": [
+   856,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50756380": [
+   146,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50761388": [
+   332,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50760716": [
+   203,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50760520": [
+   560,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50760079": [
+   196,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50759957": [
+   398,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50758542": [
+   390,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50758376": [
+   360,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50757548": [
+   689,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50757517": [
+   831,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "hn:50757204": [
+   468,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "lobsters:igmf3e": [
+   32,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3tyvsdocv26": [
+   234,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tmt3wwzv2j": [
+   105,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3tlywxnm52j": [
+   448,
+   "2026-12-04T16:14:18.267940+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n3tgae3fe32v": [
+   21,
+   "2026-12-04T16:14:18.267940+00:00"
   ]
  }
 }
