@@ -1509,18 +1509,19 @@
   "https://3dnews.ru/1152183/#6b126a3ed6b9342d3e0c0653",
   "572b254f9b8a857e7719c49f560ba9c9",
   "https://www.theregister.com/a/5314701",
-  "https://www.theverge.com/?p=1050779"
+  "https://www.theverge.com/?p=1050779",
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wb2soh5q2j"
  ],
  "posted": {
-  "viral": 251,
+  "viral": 252,
   "editorial": 252
  },
  "recent_labels": [
-  "The Hacker News",
   "Hacker News",
   "The Record",
   "Habr",
-  "The Register"
+  "The Register",
+  "Filippo Valsorda"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -1600,29 +1601,16 @@
    "source": "The Register",
    "score": 0.44513,
    "at": "2026-12-04T23:25:07.186125+00:00"
+  },
+  {
+   "title": "هشدار درباره آسیب‌پذیری احتمالی در رمزنگاری ECC",
+   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3wb2soh5q2j",
+   "source": "Filippo Valsorda",
+   "score": 0.23386,
+   "at": "2026-12-05T14:36:56.871328+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "android",
-    "feature",
-    "find",
-    "google",
-    "help",
-    "hub",
-    "important",
-    "locate",
-    "put",
-    "remember",
-    "soon",
-    "things",
-    "tracker",
-    "where",
-    "without"
-   ],
-   "at": "2026-09-01T18:41:58.391215+00:00"
-  },
   {
    "sig": [
     "ai-powered",
@@ -7133,61 +7121,32 @@
     "news"
    ],
    "at": "2026-12-04T23:25:07.186125+00:00"
+  },
+  {
+   "sig": [
+    "256-bit",
+    "attack",
+    "barely",
+    "barely-practical",
+    "because",
+    "bits",
+    "convinced",
+    "days",
+    "difference",
+    "discounting",
+    "ecc",
+    "months",
+    "part",
+    "point",
+    "remember",
+    "security",
+    "taking",
+    "there"
+   ],
+   "at": "2026-12-05T14:36:56.871328+00:00"
   }
  ],
  "snapshots": {
-  "hn:50520518": [
-   143,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50520182": [
-   557,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50520148": [
-   141,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50519924": [
-   169,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50519744": [
-   402,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50519354": [
-   595,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50518567": [
-   692,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50517838": [
-   351,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50517815": [
-   256,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50517803": [
-   99,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50517602": [
-   590,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50517488": [
-   1761,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
-  "hn:50517321": [
-   423,
-   "2026-11-16T23:28:04.369836+00:00"
-  ],
   "lobsters:dgvb5g": [
    59,
    "2026-11-16T23:28:04.369836+00:00"
@@ -9535,6 +9494,58 @@
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3udfk6o5h2j": [
    170,
    "2026-12-04T23:25:05.217279+00:00"
+  ],
+  "hn:50773224": [
+   175,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "hn:50772179": [
+   291,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "hn:50771319": [
+   558,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "hn:50770970": [
+   828,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "hn:50770896": [
+   187,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "hn:50770393": [
+   297,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "hn:50770294": [
+   289,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "hn:50770069": [
+   197,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3vch2cafc27": [
+   154,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3vjc6kyqs25": [
+   415,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wcio46kw2u": [
+   148,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wb2soh5q2j": [
+   77,
+   "2026-12-05T14:36:53.554197+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3vlsgshts2x": [
+   5,
+   "2026-12-05T14:36:53.554197+00:00"
   ]
  }
 }
