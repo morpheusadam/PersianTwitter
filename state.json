@@ -1517,18 +1517,19 @@
   "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
   "https://openai.com/index/joint-statement-recent-advances-cryptography",
   "https://www.theverge.com/?p=1050928",
-  "TheNextWeb=e601e5f404950672ce651d9a8a419414"
+  "TheNextWeb=e601e5f404950672ce651d9a8a419414",
+  "hn:50787332"
  ],
  "posted": {
-  "viral": 252,
+  "viral": 253,
   "editorial": 254
  },
  "recent_labels": [
-  "Habr",
   "The Register",
   "Filippo Valsorda",
   "EFF",
-  "The Hacker News"
+  "The Hacker News",
+  "Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -1629,38 +1630,16 @@
    "source": "The Hacker News",
    "score": 0.80893,
    "at": "2026-12-06T14:36:45.116108+00:00"
+  },
+  {
+   "title": "دخالت مقامات دولتی در پرونده قاچاق تراشه‌های Nvidia به چین",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "source": "newrepublic.com",
+   "score": 0.49749,
+   "at": "2026-12-06T22:25:53.474472+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agencies",
-    "any",
-    "apparent",
-    "asked",
-    "axon",
-    "batten",
-    "camera",
-    "cop",
-    "deleted",
-    "down",
-    "exactly",
-    "flock",
-    "hatches",
-    "help",
-    "like",
-    "look",
-    "optics",
-    "outpost",
-    "redesign",
-    "talk",
-    "there",
-    "think",
-    "webinar",
-    "while"
-   ],
-   "at": "2026-09-02T14:36:50.789653+00:00"
-  },
   {
    "sig": [
     "campaign",
@@ -7158,81 +7137,22 @@
     "weaknesses"
    ],
    "at": "2026-12-06T14:36:45.116108+00:00"
+  },
+  {
+   "sig": [
+    "deputies",
+    "fbi",
+    "lutnick",
+    "meddled",
+    "much",
+    "nvidia",
+    "probes",
+    "went"
+   ],
+   "at": "2026-12-06T22:25:53.474472+00:00"
   }
  ],
  "snapshots": {
-  "hn:50532191": [
-   531,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50532118": [
-   140,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50532086": [
-   794,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50531751": [
-   660,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50531484": [
-   234,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "lobsters:1dj9w1": [
-   156,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "lobsters:g0bf9i": [
-   33,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "lobsters:yqmfzq": [
-   35,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "lobsters:oj87qu": [
-   30,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2k2wyibvd2t": [
-   271,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2k2i7uao22z": [
-   828,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2jvmvnjkc27": [
-   685,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2jub2y5r42k": [
-   96,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ju4aridk2r": [
-   846,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2jk7aciru2a": [
-   302,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2jf3odzfs2r": [
-   132,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2jeczqcfj2r": [
-   128,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2jlhapz522o": [
-   33,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n2jchuqtfk2r": [
    131,
    "2026-11-17T23:02:32.688001+00:00"
@@ -9560,6 +9480,78 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3y2skadno26": [
    311,
    "2026-12-06T14:36:42.910913+00:00"
+  ],
+  "hn:50787683": [
+   101,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50787563": [
+   113,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50787332": [
+   448,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50785772": [
+   286,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50785466": [
+   121,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50785178": [
+   185,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50785139": [
+   72,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50785118": [
+   188,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50785014": [
+   465,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50784883": [
+   1199,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50784182": [
+   696,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50784058": [
+   476,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50783703": [
+   1038,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "hn:50783316": [
+   1218,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "lobsters:k23mxz": [
+   26,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "lobsters:hsfd0y": [
+   29,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3zs4uzj722i": [
+   75,
+   "2026-12-06T22:25:51.286089+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3zfs4ymec2c": [
+   5,
+   "2026-12-06T22:25:51.286089+00:00"
   ]
  }
 }
