@@ -1512,18 +1512,23 @@
   "https://www.theverge.com/?p=1050779",
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n3wb2soh5q2j",
   "112579 at https://www.eff.org",
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3xa42bcrc2a"
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3xa42bcrc2a",
+  "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+  "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "https://www.theverge.com/?p=1050928",
+  "TheNextWeb=e601e5f404950672ce651d9a8a419414"
  ],
  "posted": {
   "viral": 252,
-  "editorial": 253
+  "editorial": 254
  },
  "recent_labels": [
-  "The Record",
   "Habr",
   "The Register",
   "Filippo Valsorda",
-  "EFF"
+  "EFF",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -1617,25 +1622,16 @@
    "source": "EFF",
    "score": 0.40081,
    "at": "2026-12-05T22:26:00.533169+00:00"
+  },
+  {
+   "title": "کشف ضعف‌های بنیادین در رمزنگاری اینترنت توسط OpenAI و Anthropic",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "score": 0.80893,
+   "at": "2026-12-06T14:36:45.116108+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "acer",
-    "asus",
-    "design",
-    "desktop",
-    "future",
-    "msi",
-    "nvidia",
-    "rtx",
-    "sff",
-    "shows",
-    "spark"
-   ],
-   "at": "2026-09-02T09:48:14.099302+00:00"
-  },
   {
    "sig": [
     "agencies",
@@ -7139,33 +7135,32 @@
     "weekends"
    ],
    "at": "2026-12-05T22:26:00.533169+00:00"
+  },
+  {
+   "sig": [
+    "advances",
+    "anthropic",
+    "behind",
+    "confirm",
+    "cryptography",
+    "flaws",
+    "found",
+    "internet",
+    "joint",
+    "model",
+    "nsa",
+    "openai",
+    "recent",
+    "securing",
+    "statement",
+    "testing",
+    "warning",
+    "weaknesses"
+   ],
+   "at": "2026-12-06T14:36:45.116108+00:00"
   }
  ],
  "snapshots": {
-  "hn:50534631": [
-   590,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50534044": [
-   436,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50532849": [
-   1383,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50532385": [
-   219,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50532322": [
-   154,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
-  "hn:50532315": [
-   265,
-   "2026-11-17T23:02:32.688001+00:00"
-  ],
   "hn:50532191": [
    531,
    "2026-11-17T23:02:32.688001+00:00"
@@ -9541,6 +9536,30 @@
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n3xa42bcrc2a": [
    25,
    "2026-12-05T22:25:58.757227+00:00"
+  ],
+  "hn:50781892": [
+   377,
+   "2026-12-06T14:36:42.910913+00:00"
+  ],
+  "hn:50781297": [
+   428,
+   "2026-12-06T14:36:42.910913+00:00"
+  ],
+  "hn:50781026": [
+   92,
+   "2026-12-06T14:36:42.910913+00:00"
+  ],
+  "hn:50780836": [
+   501,
+   "2026-12-06T14:36:42.910913+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3y5ebxspd2q": [
+   420,
+   "2026-12-06T14:36:42.910913+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3y2skadno26": [
+   311,
+   "2026-12-06T14:36:42.910913+00:00"
   ]
  }
 }
