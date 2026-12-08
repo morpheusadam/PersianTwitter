@@ -1519,18 +1519,22 @@
   "https://www.theverge.com/?p=1050928",
   "TheNextWeb=e601e5f404950672ce651d9a8a419414",
   "hn:50787332",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n43q6azsc62c"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n43q6azsc62c",
+  "https://www.theregister.com/a/5314992",
+  "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+  "https://www.neowin.net/news/almost-300-million-email-addresses-were-allegedly-exposed-in-the-doordash-hack/",
+  "hn:50803268"
  ],
  "posted": {
-  "viral": 254,
+  "viral": 255,
   "editorial": 254
  },
  "recent_labels": [
-  "Filippo Valsorda",
   "EFF",
   "The Hacker News",
   "Hacker News",
-  "404 Media"
+  "404 Media",
+  "Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -1645,28 +1649,16 @@
    "source": "404media.co",
    "score": 0.66681,
    "at": "2026-12-07T17:24:38.932810+00:00"
+  },
+  {
+   "title": "قطع عمدی سیستم‌های شرکت بیمه Allstate برای مقابله با تهدیدات",
+   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+   "source": "techcrunch.com",
+   "score": 0.12112,
+   "at": "2026-12-08T05:45:17.484646+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "ban",
-    "bans",
-    "eighth",
-    "generative",
-    "grade",
-    "mamdani",
-    "middle",
-    "nyc",
-    "public",
-    "school",
-    "schools",
-    "students",
-    "through",
-    "tools"
-   ],
-   "at": "2026-09-02T21:55:01.912905+00:00"
-  },
   {
    "sig": [
     "engineers",
@@ -7167,85 +7159,22 @@
     "without"
    ],
    "at": "2026-12-07T17:24:38.932810+00:00"
+  },
+  {
+   "sig": [
+    "allstate",
+    "ceo",
+    "done",
+    "intentionally",
+    "necessary",
+    "outage",
+    "tech",
+    "widespread"
+   ],
+   "at": "2026-12-08T05:45:17.484646+00:00"
   }
  ],
  "snapshots": {
-  "hn:50547583": [
-   306,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50547423": [
-   118,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50547374": [
-   1719,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50547344": [
-   615,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50547236": [
-   93,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50546922": [
-   144,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50546914": [
-   520,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50546465": [
-   577,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50546312": [
-   217,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50545232": [
-   281,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50544821": [
-   227,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "hn:50544541": [
-   102,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "lobsters:a1uff5": [
-   38,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "lobsters:cwxmdw": [
-   68,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2mgw7w3lc2f": [
-   207,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2lxcv2k7d2e": [
-   175,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ls5lq2lc25": [
-   106,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n2m6joljbck2": [
-   67,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n2mcxfyrw22s": [
-   30,
-   "2026-11-18T22:12:26.782017+00:00"
-  ],
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n2lv56lfbr2f": [
    75,
    "2026-11-18T22:12:26.782017+00:00"
@@ -9569,6 +9498,82 @@
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n43hkzugwk2e": [
    5,
    "2026-12-07T17:23:55.600624+00:00"
+  ],
+  "hn:50803387": [
+   78,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50803268": [
+   299,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50803168": [
+   108,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50802686": [
+   99,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50802529": [
+   195,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50802424": [
+   117,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50802204": [
+   301,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50800830": [
+   335,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50800677": [
+   741,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50800629": [
+   71,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50799662": [
+   514,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50799396": [
+   247,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50799160": [
+   360,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50798894": [
+   222,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50798847": [
+   263,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "hn:50798828": [
+   991,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "lobsters:2rjlel": [
+   31,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n44awlhgq52l": [
+   187,
+   "2026-12-08T05:44:51.511491+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n442u7u65c2t": [
+   6,
+   "2026-12-08T05:44:51.511491+00:00"
   ]
  }
 }
