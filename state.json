@@ -1530,18 +1530,20 @@
   "https://3dnews.ru/1152366/#6b18645f753cdab14f0ef936",
   "3196ef37c3810588f2927769106f9ab8",
   "1480350",
-  "https://tech.slashdot.org/story/26/12/08/1945204/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+  "https://tech.slashdot.org/story/26/12/08/1945204/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.theregister.com/a/5315465",
+  "https://slashdot.org/story/26/12/09/1846221/samsung-makes-its-largest-ever-acquisition-with-145-billion-purchase-of-modexus?utm_source=rss1.0mainlinkanon&utm_medium=feed"
  ],
  "posted": {
   "viral": 256,
-  "editorial": 255
+  "editorial": 256
  },
  "recent_labels": [
-  "Hacker News",
   "404 Media",
   "Hacker News",
   "404 Media",
-  "Habr"
+  "Habr",
+  "The Register"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -1677,20 +1679,16 @@
    "source": "Habr",
    "score": 1.40137,
    "at": "2026-12-09T04:13:16.702340+00:00"
+  },
+  {
+   "title": "تلاش برای مهار هوش مصنوعی و چالش‌های امنیتی آن",
+   "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
+   "source": "The Register",
+   "score": 0.46342,
+   "at": "2026-12-09T19:14:23.297343+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "connected",
-    "fleet",
-    "horizon",
-    "models",
-    "open",
-    "six"
-   ],
-   "at": "2026-09-03T18:51:28.274493+00:00"
-  },
   {
    "sig": [
     "android",
@@ -7191,85 +7189,27 @@
     "unveils"
    ],
    "at": "2026-12-09T04:13:16.702340+00:00"
+  },
+  {
+   "sig": [
+    "14.5",
+    "acquisition",
+    "bill",
+    "billion",
+    "chill",
+    "cooling",
+    "datacenter",
+    "largest-ever",
+    "modexus",
+    "outfit",
+    "purchase",
+    "samsung",
+    "takes"
+   ],
+   "at": "2026-12-09T19:14:23.297343+00:00"
   }
  ],
  "snapshots": {
-  "lobsters:pqyuhk": [
-   53,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "lobsters:rzuasm": [
-   219,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "lobsters:elmy67": [
-   34,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "lobsters:uzn2t6": [
-   29,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "lobsters:usdf7t": [
-   31,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2oovhxlw224": [
-   452,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ooiedzbk2a": [
-   93,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2oj4v7s2k24": [
-   177,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ohrokhar2e": [
-   246,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ofb4pm5q2e": [
-   256,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2oegew2g22k": [
-   267,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2oefm2ub224": [
-   4080,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ocvinlrm2c": [
-   771,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2ochc47r224": [
-   1952,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n2oqrllnuc2s": [
-   22,
-   "2026-11-19T22:43:40.945245+00:00"
-  ],
-  "hn:50572503": [
-   694,
-   "2026-11-20T14:13:55.674364+00:00"
-  ],
-  "hn:50572448": [
-   136,
-   "2026-11-20T14:13:55.674364+00:00"
-  ],
-  "hn:50572430": [
-   229,
-   "2026-11-20T14:13:55.674364+00:00"
-  ],
-  "hn:50572355": [
-   439,
-   "2026-11-20T14:13:55.674364+00:00"
-  ],
   "hn:50572116": [
    570,
    "2026-11-20T14:13:55.674364+00:00"
@@ -9593,6 +9533,82 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n46nzs4shl2a": [
    377,
    "2026-12-09T04:13:13.222382+00:00"
+  ],
+  "hn:50826306": [
+   93,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50825765": [
+   717,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50825485": [
+   126,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50825328": [
+   297,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50825254": [
+   150,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50823972": [
+   484,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50823377": [
+   589,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50823054": [
+   398,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50822944": [
+   1836,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50821821": [
+   230,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50820868": [
+   311,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50820041": [
+   183,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "lobsters:l9iu1f": [
+   80,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "lobsters:vsm96n": [
+   29,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4axsyrli72a": [
+   119,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4arxcismd2l": [
+   98,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ar3rrssj26": [
+   131,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4agzryg372u": [
+   346,
+   "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n47wc3lbuk2g": [
+   17,
+   "2026-12-09T19:14:14.876812+00:00"
   ]
  }
 }
