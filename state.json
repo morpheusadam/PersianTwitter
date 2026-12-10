@@ -1532,18 +1532,25 @@
   "1480350",
   "https://tech.slashdot.org/story/26/12/08/1945204/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "https://www.theregister.com/a/5315465",
-  "https://slashdot.org/story/26/12/09/1846221/samsung-makes-its-largest-ever-acquisition-with-145-billion-purchase-of-modexus?utm_source=rss1.0mainlinkanon&utm_medium=feed"
+  "https://slashdot.org/story/26/12/09/1846221/samsung-makes-its-largest-ever-acquisition-with-145-billion-purchase-of-modexus?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+  "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+  "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+  "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+  "https://www.theregister.com/a/5315704",
+  "https://www.securityweek.com/?p=51333",
+  "TheNextWeb=b829bc1ac6826d18b132fbab147d9a66"
  ],
  "posted": {
   "viral": 256,
-  "editorial": 256
+  "editorial": 257
  },
  "recent_labels": [
-  "404 Media",
   "Hacker News",
   "404 Media",
   "Habr",
-  "The Register"
+  "The Register",
+  "The Hacker News"
  ],
  "last_digest": "2026-12-04",
  "history": [
@@ -1686,23 +1693,16 @@
    "source": "The Register",
    "score": 0.46342,
    "at": "2026-12-09T19:14:23.297343+00:00"
+  },
+  {
+   "title": "آسیب‌پذیری بحران ساز ASP.NET هدف حملات سایبری قرار گرفت",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "source": "The Hacker News",
+   "score": 0.98227,
+   "at": "2026-12-10T08:27:51.281706+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "android",
-    "days",
-    "declaring",
-    "freedom",
-    "google",
-    "restricts",
-    "side-loading",
-    "until",
-    "war"
-   ],
-   "at": "2026-09-03T21:48:40.802493+00:00"
-  },
   {
    "sig": [
     "around",
@@ -7207,109 +7207,43 @@
     "takes"
    ],
    "at": "2026-12-09T19:14:23.297343+00:00"
+  },
+  {
+   "sig": [
+    "active",
+    "already",
+    "asp.net",
+    "attack",
+    "attacks",
+    "attempts",
+    "bug",
+    "businesses",
+    "critical",
+    "disclosure",
+    "draws",
+    "exploitation",
+    "exploited",
+    "exposes",
+    "flaw",
+    "hours",
+    "iis",
+    "microsoft",
+    "nemesiis",
+    "net",
+    "patch",
+    "servers",
+    "tells",
+    "under",
+    "vulnerability",
+    "widely",
+    "widespread",
+    "within",
+    "zero-click"
+   ],
+   "at": "2026-12-10T08:27:51.281706+00:00"
   }
  ],
  "snapshots": {
-  "hn:50572116": [
-   570,
-   "2026-11-20T14:13:55.674364+00:00"
-  ],
-  "hn:50571189": [
-   860,
-   "2026-11-20T14:13:55.674364+00:00"
-  ],
-  "hn:50570479": [
-   714,
-   "2026-11-20T14:13:55.674364+00:00"
-  ],
-  "hn:50569516": [
-   187,
-   "2026-11-20T14:13:55.674364+00:00"
-  ],
-  "hn:50573087": [
-   311,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "lobsters:kkglbw": [
-   67,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "lobsters:hneb5m": [
-   53,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50581438": [
-   180,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50581084": [
-   221,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50580536": [
-   102,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50580385": [
-   98,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50579568": [
-   2028,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50579331": [
-   380,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50578794": [
-   475,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50578358": [
-   371,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50577901": [
-   491,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50577613": [
-   308,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50577265": [
-   482,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50576855": [
-   1759,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50576232": [
-   361,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50575644": [
-   651,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50574968": [
-   5028,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50574383": [
-   628,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50573886": [
-   603,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
-  "hn:50573681": [
-   170,
-   "2026-11-20T21:54:38.104744+00:00"
-  ],
   "lobsters:cmifpg": [
    114,
    "2026-11-20T21:54:38.104744+00:00"
@@ -9609,6 +9543,106 @@
   "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n47wc3lbuk2g": [
    17,
    "2026-12-09T19:14:14.876812+00:00"
+  ],
+  "hn:50833569": [
+   315,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50833479": [
+   655,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50832741": [
+   430,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50831882": [
+   221,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50831834": [
+   292,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50831638": [
+   71,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50831621": [
+   220,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50831582": [
+   114,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50831338": [
+   303,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50830140": [
+   270,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50829443": [
+   292,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50829167": [
+   757,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50829150": [
+   84,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50828982": [
+   1117,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50828924": [
+   406,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50828826": [
+   88,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50828804": [
+   399,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50828791": [
+   748,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50828710": [
+   162,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "hn:50828392": [
+   203,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "lobsters:s51rmb": [
+   25,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4buqacdps2y": [
+   336,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bolfv4jk24": [
+   57,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4bay4opkc2b": [
+   251,
+   "2026-12-10T08:27:38.569262+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4bfciatoc2w": [
+   57,
+   "2026-12-10T08:27:38.569262+00:00"
   ]
  }
 }
