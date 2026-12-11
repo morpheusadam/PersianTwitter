@@ -1541,91 +1541,24 @@
   "https://www.securityweek.com/?p=51333",
   "TheNextWeb=b829bc1ac6826d18b132fbab147d9a66",
   "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-  "https://habr.com/ru/articles/1118688/"
+  "https://habr.com/ru/articles/1118688/",
+  "hn:50857341",
+  "hn:50857365",
+  "lobsters:dghvwf"
  ],
  "posted": {
-  "viral": 256,
+  "viral": 257,
   "editorial": 258
  },
  "recent_labels": [
-  "404 Media",
   "Habr",
   "The Register",
   "The Hacker News",
-  "InfoQ"
+  "InfoQ",
+  "Hacker News"
  ],
- "last_digest": "2026-12-04",
+ "last_digest": "2026-12-11",
  "history": [
-  {
-   "title": "تجربه‌ی کاربری از ابزار برنامه‌نویسی Antigravity و مدل Gemini 4 Neon",
-   "url": "https://habr.com/ru/articles/1113558/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113558",
-   "source": "Habr",
-   "score": 0.91758,
-   "at": "2026-11-28T14:25:45.613124+00:00"
-  },
-  {
-   "title": "تغییر سیاست گوگل در ارسال ایمیل با دامنه‌های شخصی از ۲۰۲۷",
-   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-   "source": "emailfa.st",
-   "score": 0.17269,
-   "at": "2026-11-28T21:50:07.346279+00:00"
-  },
-  {
-   "title": "خطر مسدود شدن حساب کاربری گوگل به دلیل استفاده از Gemini",
-   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "source": "twitter.com",
-   "score": 0.13987,
-   "at": "2026-11-29T14:27:45.512568+00:00"
-  },
-  {
-   "title": "شکست فیلترینگ با استفاده از الگوریتم‌های رمزنگاری پساکوانتومی",
-   "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
-   "source": "xetera.dev",
-   "score": 0.12317,
-   "at": "2026-11-29T21:54:14.837537+00:00"
-  },
-  {
-   "title": "احضار مدیرعامل Nvidia به کنگره آمریکا برای پاسخگویی درباره امنیت ملی",
-   "url": "https://news.slashdot.org/story/26/11/30/022228/nvidia-ceo-jensen-huang-faces-new-criticism-from-us-congressmen?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "score": 0.68015,
-   "at": "2026-11-30T17:16:24.159154+00:00"
-  },
-  {
-   "title": "تأخیر در توسعه مدل هوش مصنوعی Anthropic برای ارتقای استانداردهای امنیتی",
-   "url": "https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "score": 0.32358,
-   "at": "2026-12-01T07:50:28.194399+00:00"
-  },
-  {
-   "title": "هشدار واتس‌اپ به کاربران آیفون برای به‌روزرسانی سیستم‌عامل جهت مقابله با بدافزارها",
-   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "source": "The Hacker News",
-   "score": 0.42735,
-   "at": "2026-12-02T06:00:18.618217+00:00"
-  },
-  {
-   "title": "معرفی ext: چارچوب امن برای بهبود خودکار عملکرد ایجنت‌های هوش مصنوعی",
-   "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-   "source": "ut-infraai.github.io",
-   "score": 0.09267,
-   "at": "2026-12-03T08:00:37.637202+00:00"
-  },
-  {
-   "title": "نشت اطلاعات کارکنان بندر روتردام در پی حمله سایبری",
-   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
-   "source": "The Record",
-   "score": 0.35867,
-   "at": "2026-12-04T06:52:54.482808+00:00"
-  },
-  {
-   "title": "آغاز پیش‌فروش کنسول‌های بازسازی‌شده PS5 Slim توسط سونی",
-   "url": "https://habr.com/ru/articles/1115990/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115990",
-   "source": "Habr",
-   "score": 0.36632,
-   "at": "2026-12-04T16:14:26.477307+00:00"
-  },
   {
    "title": "حمله فیشینگ به Microsoft 365 و نفوذ به شبکه‌های سازمانی",
    "url": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
@@ -1709,40 +1642,16 @@
    "source": "InfoQ",
    "score": 0.24321,
    "at": "2026-12-11T01:50:19.748088+00:00"
+  },
+  {
+   "title": "تغییر نام پروژه jank به ClojureNative برای یکپارچگی بیشتر",
+   "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "source": "jank-lang.org",
+   "score": 0.28858,
+   "at": "2026-12-11T22:14:13.887540+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "announces",
-    "built",
-    "clutter-free",
-    "defender",
-    "desktop",
-    "developers",
-    "disable",
-    "distraction-free",
-    "enjoy",
-    "entice",
-    "experience",
-    "fake",
-    "installers",
-    "kb5120998",
-    "london",
-    "meant",
-    "microsoft",
-    "project",
-    "resets",
-    "settings",
-    "software",
-    "unveils",
-    "update",
-    "weaken",
-    "windows",
-    "zenith"
-   ],
-   "at": "2026-09-04T14:28:21.877938+00:00"
-  },
   {
    "sig": [
     "able",
@@ -7250,113 +7159,18 @@
     "repos"
    ],
    "at": "2026-12-11T01:50:19.748088+00:00"
+  },
+  {
+   "sig": [
+    "being",
+    "clojurenative",
+    "jank",
+    "renamed"
+   ],
+   "at": "2026-12-11T22:14:13.887540+00:00"
   }
  ],
  "snapshots": {
-  "lobsters:32rhzb": [
-   59,
-   "2026-11-22T13:30:14.565388+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2uzclecwf25": [
-   73,
-   "2026-11-22T13:30:14.565388+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2uk7yfree2t": [
-   470,
-   "2026-11-22T13:30:14.565388+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2uxw3563224": [
-   120,
-   "2026-11-22T13:30:14.565388+00:00"
-  ],
-  "hn:50597743": [
-   241,
-   "2026-11-22T20:27:56.232785+00:00"
-  ],
-  "hn:50599583": [
-   317,
-   "2026-11-22T20:27:56.232785+00:00"
-  ],
-  "hn:50598961": [
-   138,
-   "2026-11-22T20:27:56.232785+00:00"
-  ],
-  "hn:50597959": [
-   81,
-   "2026-11-22T20:27:56.232785+00:00"
-  ],
-  "hn:50602847": [
-   335,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50602843": [
-   624,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50600789": [
-   240,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50600677": [
-   410,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50600622": [
-   197,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50600435": [
-   264,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50599762": [
-   388,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50605479": [
-   172,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50605045": [
-   290,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50604988": [
-   108,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50604472": [
-   71,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50604314": [
-   256,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50603845": [
-   300,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50603589": [
-   234,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50603465": [
-   105,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50603232": [
-   174,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50602947": [
-   838,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
-  "hn:50600838": [
-   164,
-   "2026-11-23T01:02:47.372952+00:00"
-  ],
   "lobsters:leqwqu": [
    35,
    "2026-11-23T01:02:47.372952+00:00"
@@ -9652,6 +9466,110 @@
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4dbc6etw22w": [
    28,
    "2026-12-11T01:50:12.917152+00:00"
+  ],
+  "hn:50858627": [
+   221,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50857431": [
+   1686,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50857365": [
+   263,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50857341": [
+   424,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50856949": [
+   76,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50856923": [
+   450,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50856761": [
+   618,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50856392": [
+   174,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50856305": [
+   140,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50856029": [
+   847,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50855968": [
+   208,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50855390": [
+   716,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50854844": [
+   408,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50854831": [
+   213,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50854365": [
+   109,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50852885": [
+   597,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50852616": [
+   79,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50852427": [
+   421,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50852005": [
+   3333,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "hn:50851912": [
+   698,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "lobsters:dghvwf": [
+   62,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "lobsters:9jz5ix": [
+   60,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "lobsters:pcvlmi": [
+   30,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4fyqllrgz2c": [
+   403,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4fxzgswsi2g": [
+   560,
+   "2026-12-11T22:14:10.843942+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4foorjozn2u": [
+   92,
+   "2026-12-11T22:14:10.843942+00:00"
   ]
  }
 }
