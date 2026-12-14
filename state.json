@@ -1546,17 +1546,19 @@
   "hn:50857365",
   "lobsters:dghvwf",
   "hn:50867211",
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i"
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4jialepbl2i",
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4lphgayxr2q"
  ],
  "posted": {
-  "viral": 259,
+  "viral": 260,
   "editorial": 258
  },
  "recent_labels": [
-  "The Hacker News",
   "InfoQ",
   "Hacker News",
   "Hacker News",
+  "404 Media",
   "404 Media"
  ],
  "last_digest": "2026-12-11",
@@ -1665,20 +1667,16 @@
    "source": "404media.co",
    "score": 0.12884,
    "at": "2026-12-13T09:13:47.879817+00:00"
+  },
+  {
+   "title": "انتشار اسناد نیروی هوایی آمریکا درباره شبیه‌سازی جنجالی پهپاد هوش مصنوعی",
+   "url": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
+   "source": "404media.co",
+   "score": 0.53028,
+   "at": "2026-12-14T01:13:37.713443+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "actively",
-    "chromium",
-    "exploited",
-    "rce",
-    "sandbox",
-    "versions"
-   ],
-   "at": "2026-09-04T23:09:16.352623+00:00"
-  },
   {
    "sig": [
     "aligned",
@@ -7174,85 +7172,30 @@
     "www.404media.co"
    ],
    "at": "2026-12-13T09:13:47.879817+00:00"
+  },
+  {
+   "sig": [
+    "air",
+    "drone",
+    "finally",
+    "force",
+    "human",
+    "killed",
+    "official",
+    "operator",
+    "presentation",
+    "released",
+    "rogue",
+    "simulated",
+    "test",
+    "this-is-the",
+    "which",
+    "www.404media.co"
+   ],
+   "at": "2026-12-14T01:13:37.713443+00:00"
   }
  ],
  "snapshots": {
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2yr736uql2b": [
-   270,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2yqzncohs2g": [
-   194,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n2yjmvwgpa2c": [
-   205,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2zbiqydh22d": [
-   66,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n2z5f6wby22o": [
-   61,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n2ysz6a5fs24": [
-   127,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n2yskx2gukst": [
-   234,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n2yoxoxle22s": [
-   135,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n2z3xled5s2s": [
-   7,
-   "2026-11-24T02:59:07.280869+00:00"
-  ],
-  "hn:50628932": [
-   254,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50627836": [
-   548,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50627340": [
-   918,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50626861": [
-   464,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50626578": [
-   960,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50626413": [
-   174,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50625888": [
-   128,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50625384": [
-   240,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50625004": [
-   267,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
-  "hn:50624487": [
-   409,
-   "2026-11-24T16:05:47.988770+00:00"
-  ],
   "hn:50624061": [
    358,
    "2026-11-24T16:05:47.988770+00:00"
@@ -9576,6 +9519,82 @@
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4ixwrnvg22c": [
    7,
    "2026-12-13T09:13:44.428138+00:00"
+  ],
+  "hn:50881180": [
+   177,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50880582": [
+   197,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50880426": [
+   1177,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50880229": [
+   653,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50879862": [
+   784,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50879762": [
+   400,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50879699": [
+   180,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50879674": [
+   196,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50878719": [
+   202,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50876782": [
+   325,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50876644": [
+   583,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "hn:50876124": [
+   688,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "lobsters:y0zb5t": [
+   34,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4lphgayxr2q": [
+   207,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4ld22m4gb2q": [
+   298,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4lhao6ikk2z": [
+   34,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4kvnjxv5k2d": [
+   123,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4l5zknbws25": [
+   149,
+   "2026-12-14T01:13:01.479969+00:00"
+  ],
+  "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4llbdyy432d": [
+   7,
+   "2026-12-14T01:13:01.479969+00:00"
   ]
  }
 }
