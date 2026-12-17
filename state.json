@@ -1563,18 +1563,24 @@
   "TheNextWeb=c2e30423cf47907a4c1c01614f35d621",
   "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
   "lobsters:mpr6jg",
-  "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
+  "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+  "https://www.theregister.com/a/5317008",
+  "g9bkprLkbvGkqMeJGTbiGE",
+  "https://slashdot.org/story/26/12/16/2227243/microsoft-extends-classic-outlooks-life-support-to-at-least-2035?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "https://www.techspot.com/news/114998-microsoft-backs-down-classic-outlook-windows-supported-until.html",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4urie5ws62j",
+  "hn:50938539"
  ],
  "posted": {
-  "viral": 261,
+  "viral": 262,
   "editorial": 262
  },
  "recent_labels": [
-  "Wired",
   "TechSpot",
   "Hacker News",
   "Google AI",
-  "Slashdot"
+  "Slashdot",
+  "Hacker News"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -1724,30 +1730,16 @@
    "source": "Slashdot",
    "score": 0.79567,
    "at": "2026-12-17T11:50:28.990165+00:00"
+  },
+  {
+   "title": "CLOUD",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "source": "canarics.com",
+   "score": 0.29171,
+   "at": "2026-12-17T17:59:36.980940+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "always",
-    "begin",
-    "blippi",
-    "children",
-    "cocomelon",
-    "cocomelons-s",
-    "content",
-    "entertainment",
-    "human",
-    "loop",
-    "moonbug",
-    "other",
-    "popular",
-    "using",
-    "which",
-    "www.404media.co"
-   ],
-   "at": "2026-09-06T09:34:39.792962+00:00"
-  },
   {
    "sig": [
     "answer",
@@ -7238,89 +7230,23 @@
     "shuts"
    ],
    "at": "2026-12-17T11:50:28.990165+00:00"
+  },
+  {
+   "sig": [
+    "gcp",
+    "gemini",
+    "google",
+    "project",
+    "suspected",
+    "suspended",
+    "terms",
+    "violation",
+    "whole"
+   ],
+   "at": "2026-12-17T17:59:36.980940+00:00"
   }
  ],
  "snapshots": {
-  "hn:50678898": [
-   158,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50678273": [
-   238,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50678026": [
-   305,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50677861": [
-   204,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50677091": [
-   236,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50676752": [
-   370,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "lobsters:3dinjq": [
-   62,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "lobsters:rfgkyl": [
-   48,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3fk7tsskx2q": [
-   154,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3fb6fqfrk2y": [
-   124,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3exjukbdk27": [
-   653,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50687973": [
-   87,
-   "2026-11-29T14:27:40.073714+00:00"
-  ],
-  "hn:50686093": [
-   742,
-   "2026-11-29T14:27:40.073714+00:00"
-  ],
-  "hn:50686078": [
-   164,
-   "2026-11-29T14:27:40.073714+00:00"
-  ],
-  "hn:50685643": [
-   234,
-   "2026-11-29T14:27:40.073714+00:00"
-  ],
-  "hn:50685334": [
-   125,
-   "2026-11-29T14:27:40.073714+00:00"
-  ],
-  "lobsters:eri4yk": [
-   38,
-   "2026-11-29T14:27:40.073714+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3ggpuciof26": [
-   582,
-   "2026-11-29T14:27:40.073714+00:00"
-  ],
-  "hn:50686688": [
-   1109,
-   "2026-11-29T21:53:37.673776+00:00"
-  ],
-  "hn:50691676": [
-   97,
-   "2026-11-29T21:53:37.673776+00:00"
-  ],
   "hn:50691630": [
    120,
    "2026-11-29T21:53:37.673776+00:00"
@@ -9601,18 +9527,6 @@
    196,
    "2026-12-16T23:09:51.597460+00:00"
   ],
-  "hn:50933620": [
-   177,
-   "2026-12-17T11:50:26.977040+00:00"
-  ],
-  "hn:50933107": [
-   272,
-   "2026-12-17T11:50:26.977040+00:00"
-  ],
-  "hn:50932572": [
-   225,
-   "2026-12-17T11:50:26.977040+00:00"
-  ],
   "hn:50931374": [
    404,
    "2026-12-17T11:50:26.977040+00:00"
@@ -9640,6 +9554,98 @@
   "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e": [
    92,
    "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "hn:50933620": [
+   639,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50933107": [
+   1109,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50932572": [
+   342,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50938539": [
+   136,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50938286": [
+   118,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50937717": [
+   299,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50936753": [
+   890,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50936494": [
+   179,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50936183": [
+   1045,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50936177": [
+   668,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50936130": [
+   272,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50936068": [
+   149,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50935726": [
+   302,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50935665": [
+   302,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50934184": [
+   473,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "hn:50932698": [
+   172,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "lobsters:epyska": [
+   28,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uy5qd2uk2m": [
+   134,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4urie5ws62j": [
+   299,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upxdpjyu22": [
+   82,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4upppj3jr2r": [
+   190,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4uouxhdu22o": [
+   242,
+   "2026-12-17T17:59:26.419235+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4umimzzocgj": [
+   99,
+   "2026-12-17T17:59:26.419235+00:00"
   ]
  }
 }
