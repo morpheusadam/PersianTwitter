@@ -1560,18 +1560,21 @@
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
   "https://techcrunch.com/?p=3199841",
   "1483421",
-  "TheNextWeb=c2e30423cf47907a4c1c01614f35d621"
+  "TheNextWeb=c2e30423cf47907a4c1c01614f35d621",
+  "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+  "lobsters:mpr6jg",
+  "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
  ],
  "posted": {
   "viral": 261,
-  "editorial": 261
+  "editorial": 262
  },
  "recent_labels": [
-  "404 Media",
   "Wired",
   "TechSpot",
   "Hacker News",
-  "Google AI"
+  "Google AI",
+  "Slashdot"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -1714,22 +1717,16 @@
    "source": "Google AI",
    "score": 0.56434,
    "at": "2026-12-16T23:09:59.261962+00:00"
+  },
+  {
+   "title": "تعطیلی کتابخانه‌ی دیجیتال Anna's Archive به دلیل از دست رفتن دسترسی به سرورها",
+   "url": "https://yro.slashdot.org/story/26/12/16/1934231/annas-archive-shuts-down?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "score": 0.79567,
+   "at": "2026-12-17T11:50:28.990165+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "agents",
-    "blender",
-    "coding",
-    "llms",
-    "macos",
-    "til",
-    "til.simonwillison.net",
-    "using"
-   ],
-   "at": "2026-09-05T20:38:09.641585+00:00"
-  },
   {
    "sig": [
     "always",
@@ -7222,49 +7219,28 @@
     "vetted"
    ],
    "at": "2026-12-16T23:09:59.261962+00:00"
+  },
+  {
+   "sig": [
+    "action",
+    "anna",
+    "apparent",
+    "archive",
+    "down",
+    "end",
+    "enforcement",
+    "engine",
+    "goes",
+    "library",
+    "offline",
+    "search",
+    "shadow",
+    "shuts"
+   ],
+   "at": "2026-12-17T11:50:28.990165+00:00"
   }
  ],
  "snapshots": {
-  "hn:50674452": [
-   480,
-   "2026-11-28T14:25:25.233530+00:00"
-  ],
-  "hn:50674218": [
-   685,
-   "2026-11-28T14:25:25.233530+00:00"
-  ],
-  "lobsters:8djplv": [
-   33,
-   "2026-11-28T14:25:25.233530+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3ervmh56327": [
-   176,
-   "2026-11-28T14:25:25.233530+00:00"
-  ],
-  "hn:50676723": [
-   1572,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50681616": [
-   113,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50681509": [
-   306,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50680129": [
-   335,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50679288": [
-   219,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
-  "hn:50678901": [
-   755,
-   "2026-11-28T21:50:04.241401+00:00"
-  ],
   "hn:50678898": [
    158,
    "2026-11-28T21:50:04.241401+00:00"
@@ -9624,6 +9600,46 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4sf7kuhdh2g": [
    196,
    "2026-12-16T23:09:51.597460+00:00"
+  ],
+  "hn:50933620": [
+   177,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "hn:50933107": [
+   272,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "hn:50932572": [
+   225,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "hn:50931374": [
+   404,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "hn:50930674": [
+   800,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "hn:50929378": [
+   166,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "hn:50928992": [
+   312,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "hn:50928210": [
+   807,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "lobsters:mpr6jg": [
+   114,
+   "2026-12-17T11:50:26.977040+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4trwzftv22e": [
+   92,
+   "2026-12-17T11:50:26.977040+00:00"
   ]
  }
 }
