@@ -1575,18 +1575,21 @@
   "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
   "https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/",
   "https://news.slashdot.org/story/26/12/17/1928214/eu-fines-tiktok-2-billion-over-addictive-design?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-  "https://www.techspot.com/news/115011-eu-fines-tiktok-record-2-billion-over-addictive.html"
+  "https://www.techspot.com/news/115011-eu-fines-tiktok-record-2-billion-over-addictive.html",
+  "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+  "A3UHcaf3LhBkF7z28FwvgY",
+  "ZuXmKwBB2orx5MFba5VwQ3"
  ],
  "posted": {
   "viral": 262,
-  "editorial": 263
+  "editorial": 264
  },
  "recent_labels": [
-  "Hacker News",
   "Google AI",
   "Slashdot",
   "Hacker News",
-  "Wired"
+  "Wired",
+  "The Record"
  ],
  "last_digest": "2026-12-11",
  "history": [
@@ -1750,19 +1753,16 @@
    "source": "Wired",
    "score": 0.6858,
    "at": "2026-12-17T22:21:36.510793+00:00"
+  },
+  {
+   "title": "رکورد ۱۰ میلیارد دلاری سرقت رمزارز با نقش پررنگ هکرهای کره شمالی",
+   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "source": "The Record",
+   "score": 0.55677,
+   "at": "2026-12-18T11:30:53.456663+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "breaks",
-    "commit",
-    "crimes",
-    "qbittorrent",
-    "sandbox"
-   ],
-   "at": "2026-09-06T19:22:40.727794+00:00"
-  },
   {
    "sig": [
     "advice",
@@ -7259,49 +7259,38 @@
     "tiktok"
    ],
    "at": "2026-12-17T22:21:36.510793+00:00"
+  },
+  {
+   "sig": [
+    "7.4",
+    "behind",
+    "billion",
+    "coming",
+    "could",
+    "crypto",
+    "experts",
+    "hackers",
+    "high",
+    "hit",
+    "korea",
+    "korean",
+    "losses",
+    "north",
+    "record",
+    "soon",
+    "state-sponsored",
+    "steal",
+    "stole",
+    "taken",
+    "thefts",
+    "top",
+    "warn",
+    "worse"
+   ],
+   "at": "2026-12-18T11:30:53.456663+00:00"
   }
  ],
  "snapshots": {
-  "hn:50701252": [
-   205,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50701168": [
-   202,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50701050": [
-   108,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50700582": [
-   817,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50699609": [
-   293,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50699391": [
-   154,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50699328": [
-   139,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50699217": [
-   543,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50699057": [
-   162,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50698903": [
-   794,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
   "hn:50698834": [
    393,
    "2026-11-30T17:15:45.207566+00:00"
@@ -9661,6 +9650,46 @@
   "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4vcnlfths2a": [
    402,
    "2026-12-17T22:21:34.433463+00:00"
+  ],
+  "hn:50948647": [
+   127,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "hn:50947421": [
+   445,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "hn:50947153": [
+   749,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "hn:50946994": [
+   120,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "hn:50946561": [
+   195,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "hn:50946331": [
+   166,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "hn:50946046": [
+   141,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "hn:50945268": [
+   214,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n4vstwwcpc2n": [
+   56,
+   "2026-12-18T11:30:51.171807+00:00"
+  ],
+  "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
+   16,
+   "2026-12-18T11:30:51.171807+00:00"
   ]
  }
 }
