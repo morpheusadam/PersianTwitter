@@ -1578,105 +1578,22 @@
   "https://www.techspot.com/news/115011-eu-fines-tiktok-record-2-billion-over-addictive.html",
   "https://therecord.media/crypto-thefts-hit-record-ten-billion",
   "A3UHcaf3LhBkF7z28FwvgY",
-  "ZuXmKwBB2orx5MFba5VwQ3"
+  "ZuXmKwBB2orx5MFba5VwQ3",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y"
  ],
  "posted": {
-  "viral": 262,
+  "viral": 263,
   "editorial": 264
  },
  "recent_labels": [
-  "Google AI",
   "Slashdot",
   "Hacker News",
   "Wired",
-  "The Record"
+  "The Record",
+  "404 Media"
  ],
- "last_digest": "2026-12-11",
+ "last_digest": "2026-12-18",
  "history": [
-  {
-   "title": "حمله فیشینگ به Microsoft 365 و نفوذ به شبکه‌های سازمانی",
-   "url": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
-   "source": "The Register",
-   "score": 0.44513,
-   "at": "2026-12-04T23:25:07.186125+00:00"
-  },
-  {
-   "title": "هشدار درباره آسیب‌پذیری احتمالی در رمزنگاری ECC",
-   "url": "https://bsky.app/profile/filippo.abyssdomain.expert/post/3n3wb2soh5q2j",
-   "source": "Filippo Valsorda",
-   "score": 0.23386,
-   "at": "2026-12-05T14:36:56.871328+00:00"
-  },
-  {
-   "title": "افشای آسیب‌پذیری‌های جدید در الگوریتم‌های رمزنگاری کلاسیک و ضرورت مهاجرت به استانداردهای پساکوانتومی",
-   "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
-   "source": "EFF",
-   "score": 0.40081,
-   "at": "2026-12-05T22:26:00.533169+00:00"
-  },
-  {
-   "title": "کشف ضعف‌های بنیادین در رمزنگاری اینترنت توسط OpenAI و Anthropic",
-   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "source": "The Hacker News",
-   "score": 0.80893,
-   "at": "2026-12-06T14:36:45.116108+00:00"
-  },
-  {
-   "title": "دخالت مقامات دولتی در پرونده قاچاق تراشه‌های Nvidia به چین",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "source": "newrepublic.com",
-   "score": 0.49749,
-   "at": "2026-12-06T22:25:53.474472+00:00"
-  },
-  {
-   "title": "بررسی ویژگی‌های شنود هوش مصنوعی اپل واچ توسط دادستان‌های آمریکا",
-   "url": "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/",
-   "source": "404media.co",
-   "score": 0.66681,
-   "at": "2026-12-07T17:24:38.932810+00:00"
-  },
-  {
-   "title": "قطع عمدی سیستم‌های شرکت بیمه Allstate برای مقابله با تهدیدات",
-   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-   "source": "techcrunch.com",
-   "score": 0.12112,
-   "at": "2026-12-08T05:45:17.484646+00:00"
-  },
-  {
-   "title": "افزایش بدبینی و ترس عمومی آمریکایی‌ها نسبت به هوش مصنوعی",
-   "url": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
-   "source": "404media.co",
-   "score": 0.11494,
-   "at": "2026-12-08T18:54:53.102448+00:00"
-  },
-  {
-   "title": "عرضه‌ی مدل هوش مصنوعی Nano Banana 3 برای ویرایش لایه‌ای تصاویر",
-   "url": "https://habr.com/ru/companies/bothub/articles/1117650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117650",
-   "source": "Habr",
-   "score": 1.40137,
-   "at": "2026-12-09T04:13:16.702340+00:00"
-  },
-  {
-   "title": "تلاش برای مهار هوش مصنوعی و چالش‌های امنیتی آن",
-   "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
-   "source": "The Register",
-   "score": 0.46342,
-   "at": "2026-12-09T19:14:23.297343+00:00"
-  },
-  {
-   "title": "آسیب‌پذیری بحران ساز ASP.NET هدف حملات سایبری قرار گرفت",
-   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "source": "The Hacker News",
-   "score": 0.98227,
-   "at": "2026-12-10T08:27:51.281706+00:00"
-  },
-  {
-   "title": "راه‌اندازی مخازن کانتینری در Hugging Face با قابلیت حذف داده‌های تکراری",
-   "url": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-   "source": "InfoQ",
-   "score": 0.24321,
-   "at": "2026-12-11T01:50:19.748088+00:00"
-  },
   {
    "title": "تغییر نام پروژه jank به ClojureNative برای یکپارچگی بیشتر",
    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
@@ -1760,23 +1677,16 @@
    "source": "The Record",
    "score": 0.55677,
    "at": "2026-12-18T11:30:53.456663+00:00"
+  },
+  {
+   "title": "گسترش تولید محتوای غیراخلاقی با ابزارهای هوش مصنوعی چینی",
+   "url": "https://www.404media.co/chinese-ai-video-generators-unleash-a-flood-of-new-nonconsensual-porn-3/",
+   "source": "404media.co",
+   "score": 0.34597,
+   "at": "2026-12-18T17:47:51.870023+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "advice",
-    "continue",
-    "following",
-    "legal",
-    "nitter",
-    "project",
-    "resume",
-    "service",
-    "xcancel"
-   ],
-   "at": "2026-09-06T21:31:17.326225+00:00"
-  },
   {
    "sig": [
     "attackers",
@@ -7288,85 +7198,43 @@
     "worse"
    ],
    "at": "2026-12-18T11:30:53.456663+00:00"
+  },
+  {
+   "sig": [
+    "create",
+    "designer",
+    "exact",
+    "generative",
+    "generator",
+    "image",
+    "images",
+    "loophole",
+    "media",
+    "microsoft",
+    "millions",
+    "multiple",
+    "notably",
+    "nude",
+    "other",
+    "people",
+    "produce",
+    "prompts",
+    "same",
+    "seen",
+    "sharing",
+    "swift",
+    "taylor",
+    "these",
+    "times",
+    "tools",
+    "videos",
+    "viewed",
+    "which"
+   ],
+   "at": "2026-12-18T17:47:51.870023+00:00"
   }
  ],
  "snapshots": {
-  "hn:50698834": [
-   393,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50698797": [
-   1238,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50697631": [
-   1077,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "lobsters:bbo39t": [
-   100,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "lobsters:ckfcg1": [
-   84,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "lobsters:pupf4s": [
-   38,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3k3ngogds26": [
-   102,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3jxgqce6c2m": [
-   416,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3jwhggsvk2k": [
-   245,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3jafg2wfj2u": [
-   684,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3iya4qqzc25": [
-   165,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jwdofe5cg5": [
-   66,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jw5qhhxcg5": [
-   200,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jvukdo7sg5": [
-   457,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "at://did:plc:aeug3w4mdhnc2wv73hmrh36v/app.bsky.feed.post/3n3jvawbqgkg5": [
-   101,
-   "2026-11-30T17:15:45.207566+00:00"
-  ],
-  "hn:50710269": [
-   159,
-   "2026-12-01T07:50:25.696732+00:00"
-  ],
-  "hn:50709211": [
-   287,
-   "2026-12-01T07:50:25.696732+00:00"
-  ],
-  "hn:50708988": [
-   109,
-   "2026-12-01T07:50:25.696732+00:00"
-  ],
-  "hn:50708911": [
-   156,
-   "2026-12-01T07:50:25.696732+00:00"
-  ],
   "hn:50708657": [
    279,
    "2026-12-01T07:50:25.696732+00:00"
@@ -9651,10 +9519,6 @@
    402,
    "2026-12-17T22:21:34.433463+00:00"
   ],
-  "hn:50948647": [
-   127,
-   "2026-12-18T11:30:51.171807+00:00"
-  ],
   "hn:50947421": [
    445,
    "2026-12-18T11:30:51.171807+00:00"
@@ -9687,9 +9551,89 @@
    56,
    "2026-12-18T11:30:51.171807+00:00"
   ],
+  "hn:50948647": [
+   627,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
   "at://did:plc:ipt7y6qaf6fn7oeeduboqe44/app.bsky.feed.post/3n4wmrppu522i": [
-   16,
-   "2026-12-18T11:30:51.171807+00:00"
+   19,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50953208": [
+   301,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50952582": [
+   179,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50951711": [
+   289,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50951473": [
+   86,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50950493": [
+   325,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50950472": [
+   406,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50950000": [
+   942,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50949205": [
+   124,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "hn:50948271": [
+   169,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "lobsters:iqgmqg": [
+   81,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "lobsters:xqvw36": [
+   50,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "lobsters:rdx7ps": [
+   30,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xe3mfngk2h": [
+   174,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcgzujz42y": [
+   314,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y": [
+   307,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xarh2sgk2y": [
+   366,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xagczc6m22": [
+   183,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xaagqpjk2y": [
+   221,
+   "2026-12-18T17:47:49.841688+00:00"
+  ],
+  "at://did:plc:x2nsupeeo52oznrmplwapppl/app.bsky.feed.post/3n4wxaw272v2c": [
+   183,
+   "2026-12-18T17:47:49.841688+00:00"
   ]
  }
 }
