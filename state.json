@@ -1583,17 +1583,21 @@
   "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
   "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
   "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-  "hn:50960304"
+  "hn:50960304",
+  "https://www.theregister.com/a/5317583",
+  "https://www.theverge.com/?p=1059120",
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4zlp2e2wc2w",
+  "hn:50964854"
  ],
  "posted": {
-  "viral": 264,
+  "viral": 265,
   "editorial": 265
  },
  "recent_labels": [
-  "Wired",
   "The Record",
   "404 Media",
   "The Record",
+  "Hacker News",
   "Hacker News"
  ],
  "last_digest": "2026-12-18",
@@ -1702,31 +1706,16 @@
    "source": "anthropic.com",
    "score": 0.05329,
    "at": "2026-12-19T10:56:10.065835+00:00"
+  },
+  {
+   "title": "افشای اولویت‌بندی رقابت تجاری بر ایمنی در OpenAI و Anthropic",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "source": "npr.org",
+   "score": 0.18547,
+   "at": "2026-12-19T15:59:22.585615+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "chatbot",
-    "dollop",
-    "fiction",
-    "idols",
-    "interactive",
-    "large",
-    "like",
-    "marketing",
-    "seems",
-    "something",
-    "stans",
-    "there",
-    "thought",
-    "upset",
-    "usual",
-    "water",
-    "week"
-   ],
-   "at": "2026-09-07T20:42:01.890066+00:00"
-  },
   {
    "sig": [
     "answer",
@@ -7244,29 +7233,21 @@
     "safeguards"
    ],
    "at": "2026-12-19T10:56:10.065835+00:00"
+  },
+  {
+   "sig": [
+    "anthropic",
+    "employees",
+    "former",
+    "openai",
+    "prioritized",
+    "safety",
+    "winning"
+   ],
+   "at": "2026-12-19T15:59:22.585615+00:00"
   }
  ],
  "snapshots": {
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3n2qpk3vs2a": [
-   237,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50740755": [
-   145,
-   "2026-12-03T08:00:21.254336+00:00"
-  ],
-  "hn:50740554": [
-   632,
-   "2026-12-03T08:00:21.254336+00:00"
-  ],
-  "hn:50740535": [
-   156,
-   "2026-12-03T08:00:21.254336+00:00"
-  ],
-  "hn:50740295": [
-   65,
-   "2026-12-03T08:00:21.254336+00:00"
-  ],
   "hn:50736864": [
    696,
    "2026-12-03T08:00:21.254336+00:00"
@@ -9603,14 +9584,6 @@
    9,
    "2026-12-18T22:17:31.086257+00:00"
   ],
-  "hn:50962809": [
-   66,
-   "2026-12-19T10:56:07.784591+00:00"
-  ],
-  "hn:50961743": [
-   559,
-   "2026-12-19T10:56:07.784591+00:00"
-  ],
   "hn:50961089": [
    102,
    "2026-12-19T10:56:07.784591+00:00"
@@ -9646,6 +9619,34 @@
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4y5bkymss27": [
    32,
    "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "hn:50962809": [
+   1064,
+   "2026-12-19T15:59:19.139455+00:00"
+  ],
+  "hn:50961743": [
+   682,
+   "2026-12-19T15:59:19.139455+00:00"
+  ],
+  "hn:50965083": [
+   426,
+   "2026-12-19T15:59:19.139455+00:00"
+  ],
+  "hn:50964854": [
+   253,
+   "2026-12-19T15:59:19.139455+00:00"
+  ],
+  "hn:50962090": [
+   165,
+   "2026-12-19T15:59:19.139455+00:00"
+  ],
+  "lobsters:hhe2zb": [
+   37,
+   "2026-12-19T15:59:19.139455+00:00"
+  ],
+  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4zlp2e2wc2w": [
+   215,
+   "2026-12-19T15:59:19.139455+00:00"
   ]
  }
 }
