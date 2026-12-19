@@ -1582,18 +1582,19 @@
   "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n4xcfr7hms2y",
   "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
   "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
+  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "hn:50960304"
  ],
  "posted": {
-  "viral": 263,
+  "viral": 264,
   "editorial": 265
  },
  "recent_labels": [
-  "Hacker News",
   "Wired",
   "The Record",
   "404 Media",
-  "The Record"
+  "The Record",
+  "Hacker News"
  ],
  "last_digest": "2026-12-18",
  "history": [
@@ -1694,30 +1695,16 @@
    "source": "The Record",
    "score": 0.33154,
    "at": "2026-12-18T22:17:33.537805+00:00"
+  },
+  {
+   "title": "محدودیت‌های جدید Anthropic برای جلوگیری از پیشرفت سریع مدل‌های هوش مصنوعی",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "anthropic.com",
+   "score": 0.05329,
+   "at": "2026-12-19T10:56:10.065835+00:00"
   }
  ],
  "stories": [
-  {
-   "sig": [
-    "abroad",
-    "data",
-    "discussion",
-    "does",
-    "government",
-    "home",
-    "intercept",
-    "joining",
-    "kill",
-    "live",
-    "media",
-    "private",
-    "surveil",
-    "thursday",
-    "u.s",
-    "weaponize"
-   ],
-   "at": "2026-09-07T16:36:12.250311+00:00"
-  },
   {
    "sig": [
     "chatbot",
@@ -7249,53 +7236,17 @@
     "warn"
    ],
    "at": "2026-12-18T22:17:33.537805+00:00"
+  },
+  {
+   "sig": [
+    "expanding",
+    "research",
+    "safeguards"
+   ],
+   "at": "2026-12-19T10:56:10.065835+00:00"
   }
  ],
  "snapshots": {
-  "hn:50722372": [
-   262,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50722317": [
-   2654,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50721160": [
-   138,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50721097": [
-   170,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50720975": [
-   687,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50720734": [
-   352,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50720630": [
-   159,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50719485": [
-   534,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "hn:50718594": [
-   325,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "at://did:plc:vcepp6trx4vpe5ourxso4tjl/app.bsky.feed.post/3n3muvpn2xr26": [
-   153,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
-  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3nifqs3g22q": [
-   30,
-   "2026-12-02T05:59:38.901643+00:00"
-  ],
   "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n3n2qpk3vs2a": [
    237,
    "2026-12-02T05:59:38.901643+00:00"
@@ -9651,6 +9602,50 @@
   "at://did:plc:e5nncb3dr5thdkjir5cfaqfe/app.bsky.feed.post/3n4xq3woqs22f": [
    9,
    "2026-12-18T22:17:31.086257+00:00"
+  ],
+  "hn:50962809": [
+   66,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "hn:50961743": [
+   559,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "hn:50961089": [
+   102,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "hn:50960937": [
+   408,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "hn:50960304": [
+   1659,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "hn:50960211": [
+   522,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "hn:50958822": [
+   709,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "lobsters:22yiyc": [
+   76,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "lobsters:tqjdmp": [
+   78,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "lobsters:htfge9": [
+   25,
+   "2026-12-19T10:56:07.784591+00:00"
+  ],
+  "at://did:plc:kft6lu4trxowqmter2b6vg6z/app.bsky.feed.post/3n4y5bkymss27": [
+   32,
+   "2026-12-19T10:56:07.784591+00:00"
   ]
  }
 }
